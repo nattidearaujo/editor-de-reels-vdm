@@ -40,7 +40,7 @@ Espere o Codex confirmar que o editor está pronto. Se ele disser que não encon
 4. Abra **01 GRAVADOS**. Se o vídeo estiver no computador, clique em **+ Novo → Upload de arquivo**, escolha a gravação e aguarde o envio. Se já tiver enviado pelo celular, coloque a gravação nessa pasta pelo Drive e confira se consegue abri-la.
 5. No computador, clique com o botão direito no vídeo que está no Drive e escolha **Fazer download**. Abra **Downloads**. Copie o vídeo para a pasta que você abriu no Codex, **ao lado** da pasta **editor-de-reels-vdm**. Assim, o Codex abre a cópia e a sua gravação original fica guardada no Drive.
 
-Se gravou em várias partes, repita o passo 5 para cada arquivo. Você pode dizer ao Codex “Comece com o vídeo em que eu me apresento, depois use o da explicação e termine com o do convite”. Se tiver um logo ou material da marca, coloque uma cópia na mesma pasta e diga qual arquivo usar.
+Se gravou em várias partes, repita o passo 5 para cada arquivo. Você pode dizer ao Codex “Comece com o vídeo em que eu me apresento, depois use o da explicação e termine com o do convite”. Se tiver um logo ou material da marca, coloque uma cópia na mesma pasta e diga qual arquivo usar. Você pode falar suas cores, mandar um exemplo ou dizer que ainda está escolhendo. Se quiser que o Codex guarde essas escolhas para os próximos vídeos, escreva “Use o modelo em branco para guardar minha marca na pasta dos meus vídeos”. O Codex preenche sua cópia com você.
 
 ## 4. Peça a edição e assista
 
