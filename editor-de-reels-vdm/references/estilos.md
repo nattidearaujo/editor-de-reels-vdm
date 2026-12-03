@@ -1,5 +1,18 @@
 # Escolher o visual do Reel
 
+Mostre estas ideias como exemplos ilustrativos. Use a mesma fala imaginária, “Três formas de organizar sua semana”, para ela comparar o que muda na tela.
+
+| Escolha | Exemplo do que você veria |
+| --- | --- |
+| Edição simples | Começa com você falando. Junta sua abertura, dois trechos de explicação e seu fechamento. A legenda acompanha a fala. Se você tiver marca, ela aparece na capa ou nos detalhes que aprovar. |
+| Tela dividida | Você fala embaixo. Em cima, aparece uma agenda enquanto você explica como separar os horários. |
+| Palestrinha | Você explica a ideia ao lado de um quadro com três tópicos que entram um por vez. |
+| Tela verde | Você aparece na frente de uma agenda em tamanho grande e aponta para um bloco de horários. |
+| Dinamismo | A câmera aproxima no primeiro conselho. No segundo, muda o enquadramento e destaca a palavra que você acabou de falar. |
+| Trivial | Você fala enquanto arruma a mesa e abre a agenda. A atividade faz parte da gravação. |
+
+Exemplo simples sem fala: abra com o ambiente inteiro, mostre dois detalhes do que está sendo feito e termine no resultado, com o logo da mentorada se ela tiver e quiser usar.
+
 O exportador incluído cobre corte simples e legenda estática. Para outros estilos, prepare a montagem com FFmpeg ou ferramentas locais adequadas, renderize alguns segundos de teste e confirme as camadas com a mentorada. Se um efeito depender de arquivo ou ferramenta que ainda falta, explique a dependência e combine o que entra na versão atual.
 
 | Estilo | O que preparar |

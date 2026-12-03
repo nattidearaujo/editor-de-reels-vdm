@@ -34,17 +34,19 @@ Espere o Codex confirmar que o editor está pronto. Se ele disser que não encon
 
 ## 3. Grave e guarde o vídeo no Google Drive
 
-1. Grave um teste de 15 a 30 segundos com o celular em pé. Diga duas frases e faça uma pausa no meio. Passe o vídeo para o computador pelo método que já usa ou envie pelo aplicativo Google Drive no celular.
+1. Separe os vídeos que quer juntar. Se for só um teste, grave dois ou três clipes curtos com o celular em pé. Pode filmar suas mãos, um produto ou um lugar. Você pode gravar sem falar. Passe o vídeo para o computador pelo método que já usa ou envie pelo aplicativo Google Drive no celular.
 2. No computador, abra o Drive no navegador e entre na sua conta do Google. No canto superior esquerdo, clique em **+ Novo → Nova pasta**. Digite **Meus Reels** e clique em **Criar**. [Abrir seu Google Drive](https://drive.google.com/)
 3. Dê dois cliques em **Meus Reels**. Lá dentro, repita **+ Novo → Nova pasta** três vezes. Crie **01 GRAVADOS**, **02 PRONTOS PARA APROVAR** e **03 APROVADOS**, uma pasta de cada vez.
 4. Abra **01 GRAVADOS**. Se o vídeo estiver no computador, clique em **+ Novo → Upload de arquivo**, escolha a gravação e aguarde o envio. Se já tiver enviado pelo celular, coloque a gravação nessa pasta pelo Drive e confira se consegue abri-la.
 5. No computador, clique com o botão direito no vídeo que está no Drive e escolha **Fazer download**. Abra **Downloads**. Copie o vídeo para a pasta que você abriu no Codex, **ao lado** da pasta **editor-de-reels-vdm**. Assim, o Codex abre a cópia e a sua gravação original fica guardada no Drive.
 
+Se gravou em várias partes, repita o passo 5 para cada arquivo. Você pode dizer ao Codex “Comece com o vídeo em que eu me apresento, depois use o da explicação e termine com o do convite”. Se tiver um logo ou material da marca, coloque uma cópia na mesma pasta e diga qual arquivo usar.
+
 ## 4. Peça a edição e assista
 
-Cole a mensagem abaixo na conversa nova do Codex:
+Conte ao Codex o que você quer ver no vídeo. Você pode copiar esta mensagem e trocar os detalhes pelos seus. Se ainda estiver escolhendo o visual, peça exemplos da edição simples e dos cinco formatos bônus.
 
-> Use o Editor de Reels VDM. Coloquei um vídeo novo nesta pasta. Faça uma primeira versão na vertical, com cortes nas pausas longas. Mantenha minha última frase inteira e coloque legendas se conseguir conferir a fala. Guarde meu original. Salve a edição como outro arquivo e diga o nome e onde devo clicar para abrir.
+> Use o Editor de Reels VDM. Coloquei minhas gravações nesta pasta. Quero juntar meus clipes em um vídeo na vertical. Comece pela cena mais aberta, mostre os detalhes e termine com a imagem do resultado. Mantenha o som ambiente baixinho. Se eu tiver um logo na pasta, use no final. Se faltar alguma informação para editar, me pergunte. Guarde minhas gravações e me diga onde abrir o vídeo final.
 
 1. Abra o vídeo que o Codex indicar e assista com som. O arquivo de vídeo final termina em **.mp4**.
 2. No Drive, entre em **Meus Reels → 02 PRONTOS PARA APROVAR**. Clique em **+ Novo → Upload de arquivo** e selecione o vídeo editado. Aguarde o envio.
